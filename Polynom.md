@@ -9,3 +9,8 @@ between two values (currently support root only f(x)=0).
 ## public Polynom(String s)
 This Method taking the string and creating a new Polynom.
 ##public Polynom(Polynom copy)
+This Method create and copy of a Polynom 
+## public double root(double x0, double x1, double eps)
+This Method calculates a Polynomial root by using the intermediate value.
+## public void multiply(Monom m1)
+This Method multiply m1 with this Polynom.
