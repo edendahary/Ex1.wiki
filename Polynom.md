@@ -8,3 +8,4 @@ between two values (currently support root only f(x)=0).
 # Methods
 ## public Polynom(String s)
 This Method taking the string and creating a new Polynom.
+##public Polynom(Polynom copy)
